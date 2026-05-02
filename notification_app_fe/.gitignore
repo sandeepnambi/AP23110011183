@@ -1,0 +1,11 @@
+# Root gitignore
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.log
+.env*
+notification_app_fe/node_modules/
+notification_app_fe/.next/
+notification_app_be/node_modules/
